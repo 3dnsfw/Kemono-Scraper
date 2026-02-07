@@ -19,7 +19,7 @@
   "license": "MIT",
   "dependencies": {
     "@tanuel/async-queue": "^1.0.1",
-    "axios": "^1.13.2",
+    "axios": "^1.13.4",
     "chalk": "^5.6.2",
     "fs-extra": "^11.3.3",
     "http-proxy-agent": "^7.0.2",
